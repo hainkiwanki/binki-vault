@@ -1,6 +1,6 @@
 ---
 tags: []
-color: "green"
+color: "#1ED760"
 ---
 
 # Story
