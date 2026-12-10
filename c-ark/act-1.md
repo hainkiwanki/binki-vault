@@ -1,6 +1,6 @@
 # Act 1 - Awakening
 Small cutscene of the player waking up. As the player awakens from their cryopod, an announcement is heard slightly before the player takes control of the character: 
-:::text{align="center", font="Courier New"}
+:::text{align="center", font="courier new"}
 “Cyrosleep Unit xx-xx successfully revived.”
 :::
 where xx-xx is a number generated based on character creation settings and choices. 
