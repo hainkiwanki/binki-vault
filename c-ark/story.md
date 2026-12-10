@@ -1,3 +1,4 @@
+# Story
 ## Premise
 The extrasolar generational spaceship ‘Centennial Ark’, or C.Ark for short (pronounced /kɑːk/ kark not c-ark, cark means die), was built under the supervision and funds from the world-famous-entrepreneur Alexander Midas. The ship and its purpose were marketed as the new era of humanity or a salvation for the poor, as the ship would take individuals and families to a new planet where they could live the rest of their lives for a fraction of the cost of the current modern day on Earth. 
 
