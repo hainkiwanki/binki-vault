@@ -13,14 +13,17 @@ On earth, family and friends of the people onboard the C.Ark would/could receive
 3 solutions towards the spaceship: 
   1.	Remain on course
   2.	Change the course back to Earth 
-  3.	Change the course to another livable planet 
+  3.	Change the course to another livable planet
+
 3 solutions towards spaceship population:  
   1.	Wake up everyone  
   2.	Let everyone sleep  
-  3.	Kill everyone 
+  3.	Kill everyone
+
 2 solutions towards the player: 
   1.	Go back into cryosleep 
-  2.	Build a spacecraft and leave everything behind 
+  2.	Build a spacecraft and leave everything behind
+
 4 solutions towards the spaceship’s AI: 
   1.	Shut it down (not destroying it)
   2.	Destroy it 
