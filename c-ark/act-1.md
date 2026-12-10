@@ -5,7 +5,7 @@ Small cutscene of the player waking up. As the player awakens from their cryopod
 :::
 where xx-xx is a number generated based on character creation settings and choices. 
 The AI continues:
-:::text{align="center"}
+:::text{align="center" font="typewriter"}
 “Welcome to the Centennial Ark. Initiating the Wake-Up Protocol.
 If you experience confusion, dizziness, or memory impairment, please consult the Wake-Up Manual in your assigned locker. Please complete all mandatory wake-up procedures before leaving the room. Enjoy your stay on the Centennial Ark.”
 :::
