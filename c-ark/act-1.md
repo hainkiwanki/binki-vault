@@ -1,43 +1,16 @@
 # Act 1 - Awakening
+Small cutscene of the player waking up. As the player awakens from their cryopod, an announcement is heard slightly before the player takes control of the character: 
+“Cyrosleep Unit xx-xx successfully revived.”
+where xx-xx is a number generated based on character creation settings and choices. 
+The AI continues:
+“Welcome to the Centennial Ark. Initiating the Wake-Up Protocol.
+If you experience confusion, dizziness, or memory impairment, please consult the Wake-Up Manual in your assigned locker. Please complete all mandatory wake-up procedures before leaving the room. Enjoy your stay on the Centennial Ark.”
 
-## Character Creation
-The player manually distributes their stats or selects a predefined character template. Their chosen role determines their expected initial access rights.
+Quest log update
 
-## Wake-up sequence
-The player awakens inside an isolated cryosleep chamber containing the equipment necessary to complete the entire wake-up procedure.
+The player has to look around to find their locker, loot it and read the manual. This step teaches the player the basic controls. The controls can be changed if they desire to do so. The manual should be a booklet or pamphlet with very simplistic illustrations on what is expected to be done to complete the Wake-Up Protocol.
 
-###  Step 1
-> Cryosleep Unity 17-04 successfully revived
+Quest log update
 
-A routine announcement instructs the player to consult their Wake-Up Manual if they cannot remember the procedure.
+After reading the manual, the player has to archive ... WIP
 
-### Step 2
-The player retrieves the manual from their assigned locker and reads it through their inventory.
-
-### Step 3
-The player interacts with their cryopod interface and archives their wake-up data onto a physical chip/card. Reading the logs beforehand is optional.
-
-### Step 4
-The player places their forearm inside the PCD (Personal Computer Chip) machine. It samples their blood, verifies their identity and implants a chip beneath their skin.
-
-The first anomaly occurs: the player receives incorrect access rights.
-
-```ts
-Identity...
-Confirmed.
-
-Genetic Profile...
-Confirmed.
-
-Cryosleep Duration...
-271 years.
-
-Authorization...
-...
-
-Error.
-
-Installing fallback profile.
-
-Complete.
-```
