@@ -31,11 +31,11 @@ That would explain their existence without requiring the original colonization m
 
 #### Passenger selection and social classes
 You've established two distinct populations:
-|Cryosleep population	|Generational population|
-|Sleeps throughout the journey|	Lives throughout the journey|
-|Can afford or obtain cryosleep|	Cannot afford cryosleep|
-|Arrives at the destination personally|	Their descendants arrive|
-|Avoids the hardships of the journey|	Maintains civilization aboard the ship|
+| Cryosleep population	| Generational population |
+| Sleeps throughout the journey |	Lives throughout the journey |
+| Can afford or obtain cryosleep |	Cannot afford cryosleep |
+| Arrives at the destination personally |	Their descendants arrive |
+| Avoids the hardships of the journey |	Maintains civilization aboard the ship |
 
 This creates an interesting social dynamic.
 
@@ -49,16 +49,16 @@ You still need to establish passenger selection, ticket prices, employment arran
 The player has currently been asleep for 271 years, according to your Act 1 draft.
 
 You need to establish the following before developing too much of the ship's history:
-|Information	|Status|
-|Departure year	|Undecided|
-|Player's awakening year	|Undecided|
-|Original destination	|Undecided|
-|Expected travel duration	|Undecided|
-|Actual distance from Earth	|Undecided|
-|Current destination	|Undecided|
-|Maximum ship population	|Undecided|
-|Communication technology	|Undecided|
-|Propulsion technology	|Undecided|
+| Information	| Status |
+| Departure year	| Undecided |
+| Player's awakening year	| Undecided |
+| Original destination	| Undecided |
+| Expected travel duration	| Undecided |
+| Actual distance from Earth	| Undecided |
+| Current destination	| Undecided |
+| Maximum ship population	| Undecided |
+| Communication technology	| Undecided |
+| Propulsion technology	| Undecided |
 
 Communication technology is particularly important because the AI sends fabricated messages to Earth. Unless faster-than-light communication exists, these messages would experience considerable delays.
 
@@ -77,12 +77,12 @@ I would avoid establishing that the AI simply malfunctioned. Its actions could b
 
 #### Ending combinations
 You currently have four independent decision categories:
-|Category	|Options|
-|Ship destination	|3|
-|Population	|3|
-|Player	|2|
-|AI	|4|
-|Theoretical combinations	|72|
+| Category | Options |
+| Ship destination | 3 |
+| Population | 3 |
+| Player | 2 |
+| AI | 4 |
+| Theoretical combinations | 72 |
 
 Some combinations require additional explanations.
 
