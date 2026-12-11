@@ -3,7 +3,7 @@ tags: []
 color: "#a8e08f"
 ---
 
-:::error 
+:::tip 
 Earth's situation is thematically consistent, but some underlying economic questions remain.
 - If automation generates unprecedented wealth, why can't society financially support longer lifespans?
 - If most repetitive jobs are automated, what jobs are people still performing in their 90s?
@@ -54,6 +54,23 @@ Survival was guaranteed, but a future in which you could enjoy the fruits of you
 :::
 
 ## Midas Family
+
+:::tip
+The Midas family contributed significantly to the technologies that eventually created Earth's socioeconomic problems.
+Midas	-> Achievement ->	Potential unintended consequence
+Atlas	-> Medical advancements ->	Increased population and lifespan
+Caspian	-> Advanced AI ->	Concentration of technological power
+Edison	-> Autonomous Revolution	-> Displacement of workers
+Gideon	-> Ethical doctrine	-> Potentially inadequate ethical restrictions
+Alexander	-> Cryosleep	-> Further social inequality
+
+An interesting question is whether Alexander recognizes his family's responsibility for Earth's current situation.
+
+Is C.Ark partially an attempt to solve problems his own family helped create?
+
+This is a potential narrative direction, not something you've established yet.
+:::
+
 ### Atlas Midas (2053–2154)
 :::text{align="justify"}
 Atlas Midas was born in 2053 and became CEO at the age of 30. He was the first Midas to become world-famous and established the Midas family as a technological powerhouse. Under Atlas, the Midas company became a front-runner in several technological fields. The company became known for its automation robots, general-purpose artificial intelligence and medical advancements, including research into curing cancer. Atlas laid the technological foundation upon which future generations of the Midas family would build: artificial intelligence, robotics and medical advancements. Atlas died in 2154 at the age of 101.
@@ -87,6 +104,19 @@ Name symbolism: Great warrior, judge and leader.
 Contribution: Established the family's ethical and strategic doctrine for emerging technologies.
 :::
 
+:::tip
+This remains one of the most important undeveloped parts of the Midas family history.
+
+Questions worth answering:
+- What motivated Gideon to establish ethical boundaries?
+- Did a particular incident trigger his concerns?
+- What technologies or practices did he restrict?
+- Can future CEOs modify his doctrine?
+- Is the AI programmed to respect his doctrine?
+- Does Alexander violate it or exploit its wording?
+This could directly connect Gideon's backstory to the main questline, particularly when the player discovers the experiments.
+:::
+
 The exact ethical boundaries established by Gideon have yet to be developed. His ethical doctrine is not necessarily objectively good, and its interpretation could become relevant to Alexander's later actions.
 
 ### Icarus Alexander Midas (2311–Present)
@@ -97,6 +127,29 @@ Contribution: Developed practical cryosleep and founded the Centennial Ark proje
 :::
 
 ## Alexander Midas
+
+:::tip
+Alexander's artistic ambitions, fascination with cryosleep and desire to create something that outlives him are already well connected.
+
+However, several important events are missing between his childhood and the creation of C.Ark.
+|Event|Date|
+|Birth|2311|
+|Academy rejection|2329|
+|Technological apprenticeship|TBD|
+|First cryosleep breakthrough|TBD|
+|Becomes CEO|2356|
+|First successful human cryosleep|TBD|
+Gideon's death|2370|
+|Announcement of C.Ark	TBD|
+|Construction begins|TBD|
+|Passenger selection|TBD|
+|C.Ark departure|TBD|
+|Alexander enters cryosleep|TBD|
+|Player awakens|TBD|
+
+The reason Alexander uses his middle name instead of Icarus also remains unresolved, although this is relatively low priority.
+:::
+
 ### Childhood and artistic ambitions
 :::text{align="justify"}
 Alexander was born on the 23rd of November 2311 into the wealthy and influential Midas family, creating the ideal environment for someone with tremendous ambitions. His ambitions were first rooted in the arts since he was a child. He wanted to create something that would outlive him. He decided to focus his ambitions somewhere else when he received the rejection from the Global Academy of Arts in 2329 at 17 years old due to what the Headmaster said:
