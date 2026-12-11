@@ -76,3 +76,47 @@ Name symbolism: Great warrior, judge and leader.
 :::
 
 The exact ethical boundaries established by Gideon have yet to be developed. His ethical doctrine is not necessarily objectively good, and its interpretation could become relevant to Alexander's later actions.
+
+### Icarus Alexander Midas (2311–Present)
+:::text{align="justify"}
+Born on the 23rd of November 2311, Alexander inherited the accumulated wealth, influence and technological achievements of his predecessors. Unlike his predecessors, Alexander's greatest technological achievement would be cryosleep, eventually leading to the creation of Centennial Ark.
+:::
+
+## Alexander Midas
+### Childhood and artistic ambitions
+:::text{align="justify"}
+Alexander was born on the 23rd of November 2311 into the wealthy and influential Midas family, creating the ideal environment for someone with tremendous ambitions. His ambitions were first rooted in the arts since he was a child. He wanted to create something that would outlive him. He decided to focus his ambitions somewhere else when he received the rejection from the Global Academy of Arts in 2329 at 17 years old due to what the Headmaster said:
+> "Horrible work from a spoon-fed child."
+
+Till this very day (the day the player awakens), the criticism is still a heavy debate amongst people whether or not it was justifiable. Alexander, however, has long moved on from this criticism and has become what his family is great at: a visionary and entrepreneur in technology.
+:::
+
+### Technological career and cryosleep
+:::text{align="justify"}
+In his young years, he was just an apprentice under his Midas family members that were already neck deep in researching and developing new technologies such as consciousness transmission, body modifications and artificial intelligence. One technology that caught Alexander's attention was cryosleep. The idea that you could go to sleep and wake up a century later in the blink of an eye morbidly fascinated Alexander. Humans always struggled with time. Even though their lifespan had significantly increased, the greed of humans knows no bounds. Cryosleep became his fixation, but also his success story.
+
+When he was a teenager, he once dreamed of creating art that would outlive him. Now he was creating technology that would help humanity outlive time itself. Midas sees this spaceship as his own form of "art" and his oh-so-craved creation that will live on past his own lifetime. 
+:::
+
+### The creation of Centennial Ark
+:::text{align="justify"}
+The way Alexander sees it, the world is currently overpopulated, and he thinks migration to a new planet would benefit both the going and staying population. He decides to build a generational spaceship to transport people to another planet. Midas also offers people who are desperate for a new life and cannot afford cryosleep a life on the ship. These people will not be put into cryosleep and will spend the rest of their lives, as will their future generations, on the ship. Until, hopefully, one day they land on a planet and can then join the people from cryosleep. Centennial Ark becomes both Alexander's greatest technological achievement and the creation he had always dreamed of leaving behind.
+:::
+
+### Name symbolism
+:::text{align="justify"}
+Alexander's full name is Icarus Alexander Midas, although he is publicly known as Alexander Midas.
+- Icarus: Ambition, overconfidence and reaching beyond one's limitations. A reference to the Greek myth of Icarus flying too close to the sun.
+- Alexander: Defender of mankind, reflecting his publicly perceived role in humanity's future.
+- Midas: A reference to King Midas and his association with wealth and greed.
+The reason Alexander does not publicly use his first name, Icarus, has not yet been decided.
+:::
+
+### Birth date symbolism
+23/11/2311
+:::text{align="justify"}
+The date was deliberately chosen for its numerical patterns and potential symbolism.
+- 23: The number of chromosome pairs in humans, connecting Alexander to humanity and its biological advancement.
+- 11: Resembles two pillars and could represent duality.
+- 2311: Repeats the numbers of his birth day and month.
+:::
