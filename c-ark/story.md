@@ -35,4 +35,59 @@ On earth, family and friends of the people onboard the C.Ark would/could receive
   1.	Shut it down (not destroying it)
   2.	Destroy it 
   3.	Try and fix it 
-  4.	Cooperate with it 
+  4.	Cooperate with it
+
+## History of Earth
+:::text{align="center"}
+By the end of the 24th century, Earth had solved many of its problems. Vertical farms, lab-grown produce and meat, and genetically improved crops solved food shortages. Medicine had reached the point where it could cure most previously incurable diseases and even extend lifespans well beyond 100 years. Automation together with AI replaced most, if not all, repetitive and dangerous jobs.
+Although all these achievements sound incredible, they created new problems. Society could no longer provide the necessary means to support longer lifespans, causing retirement to collapse and people to work well beyond their 90s to provide for their own families.Housing became impossible to afford, causing generations to live in the same house. Entire generations grew up knowing they would never own anything, never advance, and never reach the comfort their ancestors had.
+AI and automation created wealth beyond belief, but only for those who could step on that train at the very start: investors, tech owners, political powers, and those with inherited wealth. The wealthy lived in sanctuary cities which created the illusion that humanity was thriving.For the wealthy, life was about maintaining wealth and luxury. For everyone else, it was no longer about progress, but maintenance.
+Survival was guaranteed, but a future in which you could enjoy the fruits of your labor was not.
+:::
+
+## Midas Family
+### Atlas Midas (2053–2154)
+:::text{align="center"}
+Atlas Midas was born in 2053 and became CEO at the age of 30. He was the first Midas to become world-famous and established the Midas family as a technological powerhouse. Under Atlas, the Midas company became a front-runner in several technological fields. The company became known for its automation robots, general-purpose artificial intelligence and medical advancements, including research into curing cancer. Atlas laid the technological foundation upon which future generations of the Midas family would build: artificial intelligence, robotics and medical advancements. Atlas died in 2154 at the age of 101.
+
+Name symbolism: Strength, endurance and foundation. Atlas, in Greek mythology, carries the heavens.
+:::
+
+### Caspian Midas (2104–2159)
+:::text{align="center"}
+Caspian, the youngest son of Atlas Midas, was born in 2104. Following the death of Atlas in 2154, Caspian inherited the company. Caspian was a technological genius, particularly in the field of artificial intelligence. During his relatively short time as CEO, he managed to advance artificial intelligence tremendously. However, unlike his father, Caspian was not particularly gifted in business or leadership. Although the company maintained its positive public image, it did not experience the same financial growth under his leadership.
+Caspian was murdered in 2159. The general public believed he was simply in the wrong place at the wrong time. However, critics and conspiracy theorists believed one of his siblings might have been behind his murder. Some politicians and historians attributed his premature downfall to his poor leadership, financial management and obsession with artificial intelligence.
+
+Name symbolism: Vastness and brilliance, inspired by the Caspian Sea.
+:::
+
+### Edison Midas (2134–2273)
+Edison, the eldest son of Caspian Midas, was born in 2134 and became CEO in 2159 at the age of 25.
+
+Edison greatly admired his father's achievements in artificial intelligence. Rather than focusing on further advancing artificial intelligence itself, Edison focused on its practical applications within robotics.
+
+Being a mechanical and robotics engineer, Edison became a pioneer in autonomous robotics and industrial automation.
+
+His technological advancements contributed to what would become known as the Autonomous Revolution, a reference to the Industrial Revolution.
+
+Edison retired in 2244 at the age of 110, leaving the company to his only son, Gideon Midas.
+
+He died in 2273 at the age of 139.
+
+Name symbolism: Invention and engineering, named after Thomas Edison.
+Gideon Midas (2209–2370)
+Gideon, the only son of Edison Midas, was born in 2209 and became CEO in 2244 at the age of 35.
+
+Although Gideon was not as technologically gifted as his predecessors, he recognized something that previous generations had largely neglected: the lack of ethical boundaries surrounding their technological advancements.
+
+Gideon focused on establishing ethical boundaries within the Midas company, particularly regarding artificial intelligence and other emerging technologies.
+
+He developed and enforced a strategic doctrine that would govern both existing and future technologies developed by the company.
+
+Gideon retired in 2356 at the age of 147, leaving everything to Icarus Alexander Midas, who was 45 at the time.
+
+Gideon died in 2370 at the age of 161.
+
+Name symbolism: Great warrior, judge and leader.
+
+The exact ethical boundaries established by Gideon have yet to be developed. His ethical doctrine is not necessarily objectively good, and its interpretation could become relevant to Alexander's later actions.
