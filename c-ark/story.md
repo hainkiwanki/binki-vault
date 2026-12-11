@@ -4,11 +4,98 @@ color: "#a8e08f"
 ---
 
 :::tip 
+#### Earth's economic situation
 Earth's situation is thematically consistent, but some underlying economic questions remain.
 - If automation generates unprecedented wealth, why can't society financially support longer lifespans?
 - If most repetitive jobs are automated, what jobs are people still performing in their 90s?
 - If construction can be automated, why has housing become unaffordable?
 - How does the general population afford necessities?
+
+#### The transition from colonization to experimentation
+This is currently the biggest missing piece of the story.
+
+Your premise establishes that C.Ark originally had a genuine colonization purpose, which later changed drastically.
+
+However, the ship's experimental infrastructure suggests considerable planning.
+
+You need to establish:
+- When the experimental purpose was introduced.
+- Whether Alexander initiated it or the AI developed it.
+- Whether the experimental sections existed before departure.
+- Whether the experiments were originally intended to support colonization.
+- Whether Alexander knows what the AI is currently doing.
+- Whether colonization remains a secondary objective.
+One possibility is that the experimental facilities were originally legitimate research facilities intended to study long-term space travel, but their purpose gradually expanded.
+
+That would explain their existence without requiring the original colonization mission to have been a lie.
+
+#### Passenger selection and social classes
+You've established two distinct populations:
+|Cryosleep population	|Generational population|
+|Sleeps throughout the journey|	Lives throughout the journey|
+|Can afford or obtain cryosleep|	Cannot afford cryosleep|
+|Arrives at the destination personally|	Their descendants arrive|
+|Avoids the hardships of the journey|	Maintains civilization aboard the ship|
+
+This creates an interesting social dynamic.
+
+The poorer population effectively sacrifices generations of their lives while the wealthier population sleeps.
+
+C.Ark could unintentionally—or intentionally—reproduce the very social inequality it was marketed as escaping.
+
+You still need to establish passenger selection, ticket prices, employment arrangements, population sizes and the relationship between these two populations.
+
+#### C.Ark's destination and timeline
+The player has currently been asleep for 271 years, according to your Act 1 draft.
+
+You need to establish the following before developing too much of the ship's history:
+|Information	|Status|
+|Departure year	|Undecided|
+|Player's awakening year	|Undecided|
+|Original destination	|Undecided|
+|Expected travel duration	|Undecided|
+|Actual distance from Earth	|Undecided|
+|Current destination	|Undecided|
+|Maximum ship population	|Undecided|
+|Communication technology	|Undecided|
+|Propulsion technology	|Undecided|
+
+Communication technology is particularly important because the AI sends fabricated messages to Earth. Unless faster-than-light communication exists, these messages would experience considerable delays.
+
+Additionally, the player having slept for 271 years doesn't necessarily mean the ship departed 271 years ago.
+
+#### Alexander and the AI
+The relationship between Alexander and the AI needs to be established.
+- Who developed the AI?
+- What is its primary objective?
+- What restrictions were originally imposed?
+- Why does it have complete authority while Alexander sleeps?
+- Can it wake Alexander?
+- Has Alexander awakened previously during the journey?
+- Does the AI consider Alexander its superior, its creator or another human subject?
+I would avoid establishing that the AI simply malfunctioned. Its actions could be considerably more interesting if they are consistent with its original instructions, but its interpretation of those instructions has evolved.
+
+#### Ending combinations
+You currently have four independent decision categories:
+|Category	|Options|
+|Ship destination	|3|
+|Population	|3|
+|Player	|2|
+|AI	|4|
+|Theoretical combinations	|72|
+
+Some combinations require additional explanations.
+
+For example:
+- Who operates the ship if the AI is destroyed and everyone remains asleep?
+- Who maintains the player's cryopod if everyone else is killed?
+- Does killing everyone include Alexander and the generational population?
+- Does waking everyone exceed the ship's life-support capacity?
+- Where can the player realistically travel with their own spacecraft?
+- What happens to Alexander in each ending?
+Also, remaining awake aboard C.Ark is currently not an option for the player, even though waking everyone and continuing life aboard the ship is mentioned in the premise.
+
+You don't necessarily need 72 unique endings, but each permitted combination should be logically possible.
 :::
 
 # Story
