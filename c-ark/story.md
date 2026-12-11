@@ -3,7 +3,7 @@ tags: []
 color: "#a8e08f"
 ---
 
-:::tip 
+:::tip[Todo]{color="orange"}
 #### Earth's economic situation
 Earth's situation is thematically consistent, but some underlying economic questions remain.
 - If automation generates unprecedented wealth, why can't society financially support longer lifespans?
