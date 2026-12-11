@@ -142,7 +142,7 @@ Survival was guaranteed, but a future in which you could enjoy the fruits of you
 
 ## Midas Family
 
-:::tip
+:::tip[Todo]{color="orange"}
 The Midas family contributed significantly to the technologies that eventually created Earth's socioeconomic problems.
 Midas	-> Achievement ->	Potential unintended consequence
 Atlas	-> Medical advancements ->	Increased population and lifespan
@@ -191,7 +191,7 @@ Name symbolism: Great warrior, judge and leader.
 Contribution: Established the family's ethical and strategic doctrine for emerging technologies.
 :::
 
-:::tip
+:::tip[Todo]{color="orange"}
 This remains one of the most important undeveloped parts of the Midas family history.
 
 Questions worth answering:
@@ -215,7 +215,7 @@ Contribution: Developed practical cryosleep and founded the Centennial Ark proje
 
 ## Alexander Midas
 
-:::tip
+:::tip[Todo]{color="orange"}
 Alexander's artistic ambitions, fascination with cryosleep and desire to create something that outlives him are already well connected.
 
 However, several important events are missing between his childhood and the creation of C.Ark.
