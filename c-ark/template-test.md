@@ -1,5 +1,5 @@
 ---
-tags: []
+tags: [template]
 color: "#f4dc7a"
 ---
 
