@@ -3,6 +3,20 @@ tags: []
 color: "#f4dc7a"
 ---
 
+:::tip
+Problem: 
+Only award XP the first time an item is disassembled.
+Don't let players repeatedly assemble/disassemble the same item.
+Don't award XP for repairing the same item over and over.
+Solution:
+First time craft	125% XP
+X crafts	100% XP
+First disassemble	115% XP
+X disassembles	33% XP
+Disassemble material return	50%
+Repairs	1-2% XP
+:::
+
 # EXP curve
 
 EXP needed to complete each level, from level 1 to 100. The Grandmaster level is a flat 75,000. Levels 1 to 99 add up to **1,973,913** EXP, and **2,048,913** EXP including level 100.
