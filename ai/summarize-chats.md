@@ -1,5 +1,5 @@
 ---
-tags: [template]
+tags: []
 color: "#f4dc7a"
 ---
 # Summarize ai conversations
